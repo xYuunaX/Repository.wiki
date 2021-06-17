@@ -1,4 +1,3 @@
-# From https://github.com/dnschneid/crouton/wiki/Sommelier-%28A-more-native-alternative-to-xiwi%29
 # Basic Concepts
 `sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. It even supports hardware acceleration on platforms with "xorg" target support! It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
 # Set up
@@ -174,3 +173,4 @@ Note: Programs running through sommelier don't appear to get an icon in the Chro
 ![](https://github.com/jcdang/chromeos-ubuntu-sommelier/raw/master/intellij.png)
 # Special thanks
 Special thanks to jcdang for detailing the steps required to running sommelier at https://github.com/jcdang/chromeos-ubuntu-sommelier.
+https://github.com/dnschneid/crouton/wiki/Sommelier-%28A-more-native-alternative-to-xiwi%29
