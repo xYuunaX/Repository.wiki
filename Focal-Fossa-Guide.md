@@ -12,18 +12,18 @@ cat /proc/asound/cards.
 This will list off your audio cards on your chromebook, my cards name is chtmax98090 but yours may be different. The name of your card will be the second line after "1 [" e.g. mine was 1 [chtmax98090
 Now enter the command nano ~/.asoundrc and paste the following:
 ```
-# ~/.asoundrc`
-# overrides default alsa settings`
-# To revert back to CRAS, change "type hw" with "type cras". You do not have to change "card".`
+# ~/.asoundrc
+# overrides default alsa settings
+# To revert back to CRAS, change "type hw" with "type cras". You do not have to change "card".
  
-pcm.!default { `
-    `type hw`
-    `card J75`
+pcm.!default { 
+    type hw
+    card bdwrt5677
 }
  
-ctl.!default { `
-    `type hw`
-    `card J75`
+ctl.!default { 
+    type hw
+    card bdwrt5677
 }
 ```
 Nano may not be installed so install it using:
