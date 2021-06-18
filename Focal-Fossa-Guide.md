@@ -18,12 +18,12 @@ Now enter the command nano ~/.asoundrc and paste the following:
  
 pcm.!default { `
     `type hw`
-    `card bdwrt5677`
+    `card J75`
 }`
  
 ctl.!default { `
     `type hw`
-    `card bdwrt5677`
+    `card J75`
 }`
 ```
 Nano may not be installed so install it using:
