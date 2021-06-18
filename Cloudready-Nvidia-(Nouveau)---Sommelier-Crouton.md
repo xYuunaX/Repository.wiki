@@ -88,7 +88,7 @@ SOMMELIER_ACCELERATORS="Super_L,<Control>space,<Alt>space,<Alt>bracketleft,<Alt>
 
 SOMM=$(pidof sommelier 2> /dev/null)
 if [ -z "$SOMM" ]; then
-  sommelier -X --x-display=:0 --scale=$SCALE--glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-path=/usr/bin/Xwayland \
+  sommelier -X --x-display=:0 --scale=$SCALE --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-path=/usr/bin/Xwayland \
   --accelerators=${SOMMELIER_ACCELERATORS} --no-exit-with-child \
   /bin/sh -c "/usr/local/etc/sommelierrc" > /tmp/sommelier.log 2>&1 &
 #  /bin/sh -c "/usr/local/etc/sommelierrc" &
