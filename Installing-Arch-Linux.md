@@ -1,2 +1,4 @@
 # Format the Hard Drive
-`fdisk -l`
+```
+fdisk -l
+```
