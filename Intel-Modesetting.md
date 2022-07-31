@@ -1,8 +1,8 @@
-'''
+```
 Section "Device"
         Identifier  "Intel Graphics"
         Driver      "modesetting"
         Option      "AccelMethod"    "glamor"
         Option      "DRI"            "3"
 EndSection
-'''
+```
