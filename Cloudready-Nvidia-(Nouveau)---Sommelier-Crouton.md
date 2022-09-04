@@ -1,3 +1,4 @@
+**PLEASE ADVISE THIS IS NOT MY GUIDE, IM SAVING A COPY IN MY REPOSITORY**
 # Basic Concepts
 `sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. It even supports hardware acceleration on platforms with "xorg" target support! It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
 # Set up
