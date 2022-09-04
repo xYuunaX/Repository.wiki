@@ -1,3 +1,4 @@
+**PLEASE ADVISE THIS IS NOT MY GUIDE, IM SAVING A COPY IN MY REPOSITORY**
 ### Format the Hard Drive
 ```
 fdisk -l
