@@ -1,3 +1,4 @@
+**PLEASE ADVISE THIS IS NOT MY GUIDE, IM SAVING A COPY IN MY REPOSITORY**
 
 Install focal Fossa with this command: sudo crouton -r focal -t xorg,audio,core,gtk-extra,x11,xfce. Wait for crouton to do its thing. Create a username and pass, then sudo enter-chroot and enter the following commands:
 
