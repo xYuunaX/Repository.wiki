@@ -10,17 +10,17 @@ Unbrick a Sagemcom 2864:
 8) If you see the @ LED blink red, the modem is downloading updated firmware, so don't unplug it!!
 
 Bridge Mode:
-conf set /dev/br0/enslaved/eth2.35/stp 0
-conf set /dev/br0/enslaved/eth2.35/def_vlan 1
-conf set /dev/br0/enslaved/eth2.35/vid 1
-conf set /dev/br0/enslaved/eth2.35/tagged 0
-conf del /dev/ppp0
-conf del /dev/ppp1
-conf del /dev/ppp2
-conf set /dev/br0/dhcps/enabled 0
-conf set /fastpath/enabled 0
-conf set /dev/br1/enabled 0
-conf set /fw/enabled 0
-conf ram_set /dev/br1/volatile_enabled 0
-conf reconf 1
-system reboot
+* conf set /dev/br0/enslaved/eth2.35/stp 0
+* conf set /dev/br0/enslaved/eth2.35/def_vlan 1
+* conf set /dev/br0/enslaved/eth2.35/vid 1
+* conf set /dev/br0/enslaved/eth2.35/tagged 0
+* conf del /dev/ppp0
+* conf del /dev/ppp1
+* conf del /dev/ppp2
+* conf set /dev/br0/dhcps/enabled 0
+* conf set /fastpath/enabled 0
+* conf set /dev/br1/enabled 0
+* conf set /fw/enabled 0
+* conf ram_set /dev/br1/volatile_enabled 0
+* conf reconf 1
+* system reboot
