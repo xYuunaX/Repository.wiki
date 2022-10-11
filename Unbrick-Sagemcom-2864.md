@@ -8,3 +8,19 @@ Unbrick a Sagemcom 2864:
 6) The modem should request a DHCP address from Tftpd and then download kernel.img
 7) To get the modem to sync, you may have to factory reset the modem after it reboots. You may have to reapply the firmware rescue procedure a second time. Eventually it will sync
 8) If you see the @ LED blink red, the modem is downloading updated firmware, so don't unplug it!!
+
+Bridge Mode:
+`conf set /dev/br0/enslaved/eth2.35/stp 0`
+`conf set /dev/br0/enslaved/eth2.35/def_vlan 1`
+`conf set /dev/br0/enslaved/eth2.35/vid 1`
+`conf set /dev/br0/enslaved/eth2.35/tagged 0`
+`conf del /dev/ppp0`
+`conf del /dev/ppp1`
+`conf del /dev/ppp2`
+`conf set /dev/br0/dhcps/enabled 0`
+`conf set /fastpath/enabled 0`
+`conf set /dev/br1/enabled 0`
+`conf set /fw/enabled 0`
+`conf ram_set /dev/br1/volatile_enabled 0`
+`conf reconf 1`
+`system reboot`
